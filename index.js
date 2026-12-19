@@ -83,4 +83,3 @@ function getTaskByDateRange(startDate, endDate, isCompleted = false) {
 
 
 
-console.log(tasks)
